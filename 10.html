@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Help and Documentation</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+
+<body>
+  
+  <!-- HERO SECTION -->
+  <div class="hero-image">
+       <!-- <img src="images/hero.jpg" alt="change this">-->
+
+      <div class="hero">
+        <h1>Help and Documentation</h1>
+      </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <span class="nav-toggle" onclick="toggleMenu()">☰</span>
+    <a href="index.html">Home</a>
+    <a href="1.html">Visibility of System Status</a>
+    <a href="2.html">System and Real World Match</a>
+    <a href="3.html">User Control and Freedom</a>
+    <a href="4.html">Consistency and Standards</a>
+    <a href="5.html">Error Prevention</a>
+    <a href="6.html">Recognition vs Recall</a>
+    <a href="7.html">Flexibility and Efficiency</a>
+    <a href="8.html">Aesthetics and Minimalism</a>
+    <a href="9.html">Error Recovery</a>
+    <a href="10.html" class="active">Help and Documentation</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <section>
+      <h2>What is help and documentation?</h2>
+      <p><strong>Definition:</strong> This heuristic states that even though a system should be easy to use without documentation, users may still need help. Clear, accessible instructions or guides should be available when needed.</p>
+      <ul>
+        <li><strong>Purpose:</strong> Give users the information they need to understand or fix problems on their own.</li>
+        <li><strong>Why it matters:</strong> Even the best-designed interfaces can confuse users, so helpful documentation prevents frustration and builds confidence.</li>
+        <li><strong>Good design example:</strong> A visible “Help” or “Support” section with FAQs, tutorials, or a searchable knowledge base.</li>
+        <li><strong>Goal:</strong> Make sure users can quickly find and understand information to complete their tasks successfully.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Examples</h2>
+      <div class="media">
+        <img src="visibility-example.jpg" alt="Visibility Example" >
+        <video controls>
+          <source src="visibility.mp4" type="video/mp4" >
+        </video>
+      </div>
+    </section>
+  </div>
+
+  <footer><p>© 2025 Isabel Godfrey</p></footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelectorAll("nav a").forEach((link) =>
+        link.classList.toggle("show")
+      );
+    }
+  </script>
+</body>
+</html>

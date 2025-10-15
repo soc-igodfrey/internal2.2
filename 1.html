@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Visibility of System Status</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+
+<body>
+  
+  <!-- HERO SECTION -->
+  <div class="hero-image">
+       <!-- <img src="images/hero.jpg" alt="change this">-->
+
+      <div class="hero">
+        <h1>Visibility of System Status</h1>
+      </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <span class="nav-toggle" onclick="toggleMenu()">☰</span>
+    <a href="index.html">Home</a>
+    <a href="1.html" class="active">Visibility of System Status</a>
+    <a href="2.html">System and Real World Match</a>
+    <a href="3.html">User Control and Freedom</a>
+    <a href="4.html">Consistency and Standards</a>
+    <a href="5.html">Error Prevention</a>
+    <a href="6.html">Recognition vs Recall</a>
+    <a href="7.html">Flexibility and Efficiency</a>
+    <a href="8.html">Aesthetics and Minimalism</a>
+    <a href="9.html">Error Recovery</a>
+    <a href="10.html">Help and Documentation</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <section>
+      <h2>What is Visibility of System Status?</h2>
+      <p><strong>Definition:</strong> This heuristic means the system should always keep users informed about what is happening through clear feedback within a reasonable time.</p>
+    <ul>
+      <li><strong>Purpose:</strong> Let users know the system’s current state so they can understand and anticipate outcomes.</li>
+      <li><strong>Why it matters:</strong> Without feedback, users can become confused or think the system is unresponsive.</li>
+      <li><strong>Good design example:</strong> Progress bars during loading, notifications when actions are complete, or status indicators for online/offline states.</li>
+      <li><strong>Goal:</strong> Build trust and confidence by ensuring users always know what the system is doing.</li>
+    </ul>
+    </section>
+
+    <section>
+      <h2>Examples</h2>
+      <div class="media">
+        <img src="visibility-example.jpg" alt="Visibility Example" >
+        <video controls>
+          <source src="visibility.mp4" type="video/mp4" >
+        </video>
+      </div>
+    </section>
+  </div>
+
+  <footer><p>© 2025 Isabel Godfrey</p></footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelectorAll("nav a").forEach((link) =>
+        link.classList.toggle("show")
+      );
+    }
+  </script>
+</body>
+</html>

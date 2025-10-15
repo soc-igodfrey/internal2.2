@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Error Prevention</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+
+<body>
+  
+  <!-- HERO SECTION -->
+  <div class="hero-image">
+       <!-- <img src="images/hero.jpg" alt="change this">-->
+
+      <div class="hero">
+        <h1>Error Prevention</h1>
+      </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <span class="nav-toggle" onclick="toggleMenu()">☰</span>
+    <a href="index.html">Home</a>
+    <a href="1.html">Visibility of System Status</a>
+    <a href="2.html">System and Real World Match</a>
+    <a href="3.html">User Control and Freedom</a>
+    <a href="4.html">Consistency and Standards</a>
+    <a href="5.html" class="active">Error Prevention</a>
+    <a href="6.html">Recognition vs Recall</a>
+    <a href="7.html">Flexibility and Efficiency</a>
+    <a href="8.html">Aesthetics and Minimalism</a>
+    <a href="9.html">Error Recovery</a>
+    <a href="10.html">Help and Documentation</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <section>
+      <h2>What is Error Prevention?</h2>
+  <p><strong>Definition:</strong> This heuristic focuses on designing systems that prevent problems before they happen. A good interface minimizes the chance of user mistakes through clear instructions, constraints, and confirmations.</p>
+  <ul>
+    <li><strong>Purpose:</strong> Stop errors from occurring by guiding users toward correct actions and away from risky ones.</li>
+    <li><strong>Why it matters:</strong> Preventing mistakes is easier and less stressful for users than trying to fix them later.</li>
+    <li><strong>Good design example:</strong> A confirmation message before deleting data, or disabling unavailable options in a menu.</li>
+    <li><strong>Goal:</strong> Create a system that feels reliable and safe to use, reducing user frustration and improving confidence.</li>
+  </ul>
+    </section>
+
+    <section>
+      <h2>Examples</h2>
+      <div class="media">
+        <img src="visibility-example.jpg" alt="Visibility Example" >
+        <video controls>
+          <source src="visibility.mp4" type="video/mp4" >
+        </video>
+      </div>
+    </section>
+  </div>
+
+  <footer><p>© 2025 Isabel Godfrey</p></footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelectorAll("nav a").forEach((link) =>
+        link.classList.toggle("show")
+      );
+    }
+  </script>
+</body>
+</html>

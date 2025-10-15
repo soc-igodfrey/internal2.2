@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Jacob's 10 HCI Heuristics</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+
+<body>
+  
+  <!-- HERO SECTION -->
+  <div class="hero-image">
+       <!-- <img src="images/hero.jpg" alt="change this">-->
+
+      <div class="hero">
+        <h1>Jacob Nielson's 10 HCI Heuristics</h1>
+      </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <span class="nav-toggle" onclick="toggleMenu()">☰</span>
+    <a href="index.html" class="active">Home</a>
+    <a href="1.html">Visibility of System Status</a>
+    <a href="2.html">System and Real World Match</a>
+    <a href="3.html">User Control and Freedom</a>
+    <a href="4.html">Consistency and Standards</a>
+    <a href="5.html">Error Prevention</a>
+    <a href="6.html">Recognition vs Recall</a>
+    <a href="7.html">Flexibility and Efficiency</a>
+    <a href="8.html">Aesthetics and Minimalism</a>
+    <a href="9.html">Error Recovery</a>
+    <a href="10.html">Help and Documentation</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    <section>
+      <h2>What is the importance of the 10 heuristics?</h2>
+<ul>
+  <li><strong>Improve usability:</strong> Helps identify confusing or frustrating areas so users can navigate and complete tasks more easily.</li>
+  <li><strong>Increase user satisfaction:</strong> Makes the system more enjoyable and intuitive to use, keeping users happy and engaged.</li>
+  <li><strong>Save time and money:</strong> Catching problems early reduces the need for costly redesigns later in development.</li>
+  <li><strong>Support accessibility:</strong> Ensures the system can be used effectively by a wide range of people, including those with different abilities.</li>
+  <li><strong>Encourage consistency:</strong> Keeps layouts, terminology, and actions familiar across the interface, making it easier to learn.</li>
+  <li><strong>Guide designers:</strong> Provides a practical checklist to make informed design decisions that improve overall user experience.</li>
+</ul>
+    </section>
+
+    <section>
+      <h2>Examples</h2>
+      <div class="media">
+        <img src="visibility-example.jpg" alt="Visibility Example" >
+        <video controls>
+          <source src="visibility.mp4" type="video/mp4" >
+        </video>
+      </div>
+    </section>
+  </div>
+
+  <footer><p>© 2025 Isabel Godfrey</p></footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelectorAll("nav a").forEach((link) =>
+        link.classList.toggle("show")
+      );
+    }
+  </script>
+</body>
+</html>
